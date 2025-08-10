@@ -1,4 +1,4 @@
-🍉 Fruit Game with Hand Tracking
+**🍉 Fruit Game with Hand Tracking**
 
 Gerçek zamanlı el hareketleriyle meyve kesmeye çalışılan tek kişilik bir oyun.
 OpenCV ve MediaPipe kullanarak el takibi yapar, Pygame ile ses efektleri ve müzik ekler, gerçek zamanlı olarak meyveleri kesmeni sağlar
@@ -17,13 +17,14 @@ Oyun Kontrolleri
     • Q: Çıkış
 
 ---
-Kurulum
-
-Depoyu klonla
-```bash
-git clone https://github.com/kullaniciadi/bgame.git
-cd bgame
-
+**Kurulum ve Kullanım**
+Python 3.8+ sürümünün yüklü olduğundan emin olun.
+python -m venv venv
+source venv/bin/activate  # Linux / macOS
+venv\Scripts\activate     # Windows
+Gerekli paketleri yükleyin
+py. dosyasındaki görsel yollarını projenize göre düzenleyin
+python dosyasını çalıltırın.
 __
 Bu proje, @stereo.drift Instagram hesabında paylaşılan
 "Cursed Captcha Slicing Fruit" konseptinden ilham alınarak geliştirilmiştir.
